@@ -1,0 +1,25 @@
+<%include ./partials/header.ejs%>
+
+  <div class="w-full h-screen bg-[url(https://images.unsplash.com/photo-1485254767195-60704c46702e?q=80&w=1772&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D)] flex items-center justify-center bg-cover bg-center">
+    <!-- Add a backdrop filter for blur effect -->
+    <div class="w-[35vw]  backdrop-blur-md rounded-md px-20 py-5 mt-10"> 
+      <form action="/login" method="post">
+      <h1 class="text-3xl leading-none tracking-tighter capitalize text-center font-semibold text-black-100">welcome to pinterest</h1><br>
+      <input class="block border-1 bg-white/20 rounded-md text-white w-full px-3 py-2 text-blue-500 hover:text-gray-900 " name="username" type="text" placeholder="username"><br>
+      <input class="block border-1  bg-white/20 rounded-md w-full text-white  px-3 py-2 text-blue-500 hover:text-gray-900" name="password" type="password" placeholder="password">
+      
+      <a class="mt-2 font-semibold text-semibold text-black inline-block " href="#">forgot password <br></a>
+      <input class="block border-1 rounded-full w-full px-3 py-2 bg-red-600 text-white rounded-full text-blue-500 hover:text-gray-900" type="submit" value="login ">
+      <p class="text-xs font-semibold text-zinc-300 mt-5 text-center">By continuing, you agree to Pinterest's<br> 
+        Terms of Service
+         and acknowledge you've read <br>
+         our 
+        Privacy Policy
+        Notice at collection
+         and</p>
+      </form>
+      <a  class="inline-block mt-2 font-semibold capitalize text-black  w-full text-center " href="/register">dont have account?</a>
+    </div>
+  </div>
+
+<%include ./partials/footer.ejs%>
